@@ -3,22 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="referrer" content="no-referrer">
-  <meta name="theme-color" content="#190e14">
-  <title>Per te</title>
-  <link rel="stylesheet" href="stile.css">
-  <script src="video.js" defer></script>
+  <title>Natale 2026. Per te</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <main>
+    <video id="video" src="video.mp4" playsinline preload="metadata" aria-label="Video regalo"></video>
     <section id="invito" aria-labelledby="titolo">
-      <h1 id="titolo">Per te.</h1>
-      <button id="guarda" type="button" disabled>Guarda il video</button>
-      <p id="stato" role="status">Preparazione del video…</p>
+      <h1 id="titolo">Natale 2026.<br><span>Per te</span></h1>
+      <p class="ruota"><span aria-hidden="true">↻</span> Ruota il telefono</p>
+      <button id="play" type="button" aria-label="Riproduci con audio"><span aria-hidden="true"></span></button>
+      <p id="stato" role="status" hidden></p>
       <noscript>Attiva JavaScript per guardare il video.</noscript>
     </section>
-    <video id="filmato" controls preload="metadata" aria-label="Video regalo" hidden></video>
   </main>
 </body>
 </html>
