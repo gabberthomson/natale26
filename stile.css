@@ -1,0 +1,76 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  background: #190e14;
+  color: #fff3e7;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse at 50% 40%, #4c2332, #190e14 73%);
+}
+
+[hidden] {
+  display: none !important;
+}
+
+#invito {
+  box-sizing: border-box;
+  max-width: 32rem;
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 1.75rem;
+  font-family: Georgia, serif;
+  font-size: clamp(4rem, 17vw, 8rem);
+  font-weight: normal;
+  line-height: .95;
+  letter-spacing: -.06em;
+}
+
+button {
+  min-height: 3.25rem;
+  border: 0;
+  border-radius: 2rem;
+  padding: .8rem 1.6rem;
+  background: #fff3e7;
+  color: #311922;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: .58;
+  cursor: wait;
+}
+
+button:focus-visible {
+  outline: 2px solid #fff3e7;
+  outline-offset: 5px;
+}
+
+#stato {
+  min-height: 2.5rem;
+  margin: 1rem 0 0;
+  color: #ead2d4;
+  font-size: .9rem;
+}
+
+video {
+  display: block;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  background: #000;
+  object-fit: contain;
+}
