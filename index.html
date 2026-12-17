@@ -6,15 +6,17 @@
   <meta name="theme-color" content="#000000">
   <meta name="robots" content="noindex, nofollow">
   <title>Natale 2026. Per te</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=finale">
+  <script src="script.js?v=finale" defer></script>
 </head>
 <body>
   <main>
-    <video id="video" src="video.mp4" playsinline preload="metadata" aria-label="Video regalo"></video>
+    <video id="video" src="video.mp4?v=finale" playsinline preload="metadata" aria-label="Video regalo">
+      <track kind="subtitles" label="English" srclang="en" src="Cameo_Kiki_Wong_en.vtt" default>
+    </video>
     <section id="invito" aria-labelledby="titolo">
       <h1 id="titolo">Natale 2026.<br><span>Per te</span></h1>
-      <p class="ruota"><span aria-hidden="true">↻</span> Ruota il telefono</p>
+      <p class="ruota"><span aria-hidden="true">↻</span> Ruota il telefono in verticale</p>
       <button id="play" type="button" aria-label="Riproduci con audio"><span aria-hidden="true"></span></button>
       <p id="stato" role="status" hidden></p>
       <noscript>Attiva JavaScript per guardare il video.</noscript>

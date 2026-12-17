@@ -2,7 +2,8 @@ const video = document.querySelector('#video');
 const invito = document.querySelector('#invito');
 const play = document.querySelector('#play');
 const stato = document.querySelector('#stato');
-const orizzontale = matchMedia('(orientation: landscape)');
+const telefonoOrizzontale = matchMedia('(orientation: landscape) and (pointer: coarse)');
+const sottotitoli = video.querySelector('track').track;
 
 function mostraErrore() {
   invito.hidden = false;
@@ -18,7 +19,7 @@ function mostraErrore() {
 }
 
 play.addEventListener('click', () => {
-  if (!orizzontale.matches) return;
+  if (telefonoOrizzontale.matches) return;
   if (video.error) video.load();
 
   const fullscreenStandard = document.fullscreenEnabled && typeof video.requestFullscreen === 'function';
@@ -32,6 +33,7 @@ play.addEventListener('click', () => {
   stato.hidden = true;
   video.controls = true;
   video.muted = false;
+  sottotitoli.mode = 'showing';
   const riproduzione = video.play();
 
   if (fullscreenStandard) {
